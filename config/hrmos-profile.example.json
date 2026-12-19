@@ -1,0 +1,12 @@
+{
+  "loginPath": "/example-company/login",
+  "businessPartner": "DEMO_サンプル部",
+  "projectCode": "DEMO001",
+  "projectName": "サンプル業務",
+  "content": "作業内容の例",
+  "leaveProjectCodes": ["DEMO-LEAVE"],
+  "clockIn": "09:00",
+  "clockOut": "18:00",
+  "breakStart": "12:00",
+  "breakMinutes": 60
+}

@@ -1,0 +1,21 @@
+{
+  "startDate": "2025-04-08",
+  "endDate": "2025-04-08",
+  "dryRun": true,
+  "conflictPolicy": "error",
+  "attendance": {
+    "clockIn": "09:00",
+    "clockOut": "21:15",
+    "breaks": [
+      { "start": "12:00", "end": "13:00" },
+      { "start": "17:30", "end": "18:00" }
+    ]
+  },
+  "dailyReport": {
+    "projectCode": "DEMO001",
+    "content": "サンプル業務",
+    "additionalRows": [
+      { "projectCode": "DEMO002", "content": "社内会議", "workMinutes": 60 }
+    ]
+  }
+}

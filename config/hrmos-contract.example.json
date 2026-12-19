@@ -1,0 +1,60 @@
+{
+  "paths": {
+    "login": "/example-company/login",
+    "month": "/works/{month}",
+    "dailyReports": "/daily_reports",
+    "applicationNew": "/work_procedure/applications/new"
+  },
+  "forms": {
+    "work": {
+      "formSelector": "#work_form",
+      "fields": {
+        "clockIn": "work[start_at_str]",
+        "clockOut": "work[end_at_str]",
+        "breakStart": "work[break_1_start_at_str]",
+        "breakEnd": "work[break_1_end_at_str]",
+        "notes": "work[notes]"
+      }
+    },
+    "dailyReport": {
+      "fields": {
+        "businessPartner": {
+          "name": "daily_report[reports_attributes][0][business_partner_id]",
+          "selectByLabel": true
+        },
+        "project": {
+          "name": "daily_report[reports_attributes][0][project_id]",
+          "selectByLabel": true
+        },
+        "content": "daily_report[reports_attributes][0][service_name]",
+        "workMinutes": {
+          "name": "daily_report[reports_attributes][0][result_time_str]",
+          "format": "hhmm"
+        },
+        "notes": "daily_report[reports_attributes][0][notes]"
+      }
+    },
+    "application": {
+      "formSelector": "#upload_form",
+      "fields": {
+        "kind": "work_procedure[kind]",
+        "applicationType": {
+          "name": "work_procedure[segment_id]",
+          "selectByLabel": true
+        },
+        "startDate": {
+          "yearName": "work_procedure[date(1i)]",
+          "monthName": "work_procedure[date(2i)]",
+          "dayName": "work_procedure[date(3i)]"
+        },
+        "endDate": {
+          "yearName": "work_procedure[end_date(1i)]",
+          "monthName": "work_procedure[end_date(2i)]",
+          "dayName": "work_procedure[end_date(3i)]"
+        },
+        "term": "work_procedure[term]",
+        "reason": "work_procedure[notes]"
+      }
+    }
+  }
+}

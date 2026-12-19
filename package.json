@@ -1,0 +1,42 @@
+{
+  "name": "hrmos-attendance-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal MCP server for HRMOS attendance, daily reports, and leave applications.",
+  "bin": {
+    "hrmos-attendance-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "mcp-config": "node scripts/setup.mjs --print-config",
+    "doctor": "node scripts/setup.mjs --doctor",
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "probe": "tsx src/cli/probe.ts",
+    "verify-dates": "npm run build --silent && node dist/cli/verify-dates.js",
+    "dry-run": "npm run build --silent && node dist/cli/dry-run.js",
+    "apply-plan": "npm run build --silent && node dist/cli/apply-plan.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "cheerio": "^1.2.0",
+    "fetch-cookie": "^3.2.0",
+    "tough-cookie": "^6.0.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@vitest/coverage-v8": "^4.1.10",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}

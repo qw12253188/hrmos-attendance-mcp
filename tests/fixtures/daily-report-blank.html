@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <body>
+    <form action="/daily_reports/524" method="post">
+      <input name="_method" type="hidden" value="patch">
+      <input name="authenticity_token" type="hidden" value="csrf-token">
+      <select
+        name="daily_report[reports_attributes][0][business_partner_id]"
+        id="daily_report_reports_attributes_0_business_partner_id"
+      >
+        <option value="">選択してください</option>
+        <option value="2">DEMO_サンプル部</option>
+      </select>
+      <select
+        name="daily_report[reports_attributes][0][project_id]"
+        id="daily_report_reports_attributes_0_project_id"
+      >
+        <option value="">選択してください</option>
+      </select>
+      <input name="daily_report[reports_attributes][0][service_name]" value="">
+      <input name="daily_report[reports_attributes][0][result_time_str]" value="00:00">
+      <textarea name="daily_report[reports_attributes][0][notes]"></textarea>
+      <input name="commit" type="submit" value="登録する">
+    </form>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+  <body>
+    <form id="upload_form" action="/work_procedure/applications" method="post">
+      <input name="authenticity_token" type="hidden" value="csrf-token">
+      <select name="work_procedure[kind]"><option value="segment" selected>勤務区分等</option></select>
+      <select name="work_procedure[segment_id]">
+        <option value="25">出勤(7.5h)</option>
+        <option value="31">夏季休暇</option>
+      </select>
+      <select name="work_procedure[date(1i)]"><option>2026</option></select>
+      <select name="work_procedure[date(2i)]"><option>8</option></select>
+      <select name="work_procedure[date(3i)]"><option>14</option></select>
+      <select name="work_procedure[end_date(1i)]"><option>2026</option></select>
+      <select name="work_procedure[end_date(2i)]"><option>8</option></select>
+      <select name="work_procedure[end_date(3i)]"><option>14</option></select>
+      <input name="work_procedure[term]" type="hidden" value="0">
+      <textarea name="work_procedure[notes]"></textarea>
+      <input name="commit" type="submit" value="申請する">
+    </form>
+  </body>
+</html>

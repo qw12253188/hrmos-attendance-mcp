@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+.env
+.env.*
+!.env.example
+secrets/*
+!secrets/hrmos.example.json
+config/*.local.json
+*.local.json
+review/
+*.log
+hrmos-probe-*.json
+plans/
